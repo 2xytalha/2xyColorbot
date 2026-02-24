@@ -1,0 +1,6 @@
+keyboard
+mss
+pyinstaller
+pydirectinput
+colorama
+interception-python
